@@ -13,4 +13,7 @@ Without consent from me no one has authority over me. Acting as if this were so,
 
 I shall always be held to account for a CORPUS DELECTI (body of crime) CRIME: meaning a crime must have been proven before I can be convicted of committing that crime but...I shall always be innocent (not 'not guilty') for any alleged crimes/offences that do not have PROOF of CLAIM or AUTHORITY (or loss)
 
+There are some basic cultural assumptions I do not share, for example that silence equates to consent because in my case there can be no assumption that my silence means that I happily follow the line of argument but, rather, my default position is to be somewhat confused until later enlightened (hopefully). So it gives me a kind of "Personal Bar" that closely follows Estopell.  I do not assume that Mr means Mister as I regard that as a verbal corruption of the term, "Master" but, beyond that there is also the term "esquire" and both of these terms [Master and Esquire] are popularly considered to denote a juvenile status but in my view they are terms of seniority just as in Judo or Karate, there is the White Belt (which is commonly misunderstood to mean novice).
+
+
 [Elaboration of Disclaimer](/kensho123456/web/wiki/elaboration)
