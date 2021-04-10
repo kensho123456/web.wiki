@@ -7,7 +7,8 @@ Could you provide foundation evidence that:—
     there is someone with a higher claim on me than me;
     copy of an alleged contract where I have granted anyone authority over me;
     a witness with a higher claim against me than me;
-    witness evidence (in any form) to demonstrate that someone has a higher claim on me than me.
+    witness evidence (in any form) to demonstrate that someone has a higher claim
+    on me, than me.
 
 Without consent from me no one has authority over me. Acting as if this were so, does not constitute evidence of your authority over me: this is force not authority. The only one able to lawfully grant you authority over me is me. I DO NOT CONSENT to be forced, ruled, governed or policed UNLESS I HAVE SIGHT OF PROOF OF AUTHORITY OVER ME, I believe no such authority exists. However, if I commit a crime of HARM or LOSS against any other man or woman (or child) they DO have lawful claim and authority to prosecute me. Then there would be PROOF OF CLAIM (I have harmed them in some way). There is PROOF OF AUTHORITY (They have a RIGHT to JUSTICE) and I ought to put right what I have done wrong.
 
