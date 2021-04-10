@@ -18,8 +18,8 @@ It is intended that this essential, foundational guidance herein informs fair ju
 <a href="https://github.com/kensho123456/web/wiki/">WiKi</a></h4><p></p>
 </blockquote>
 
-<a href="http://troonite.co.uk/publicnotice/" target="_blank" id="view-source" class="mdl-button mdl-js-button mdl-button--raised mdl-js-ripple-effect mdl-color--accent mdl-color-text--accent-contrast">Public Notice</a>
-<script src="https://storage.googleapis.com/code.getmdl.io/1.0.0/material.min.js"></script>
+<a href="http://troonite.co.uk/publicnotice/" target="_blank">Public Notice</a>
+<!-- script src="https://storage.googleapis.com/code.getmdl.io/1.0.0/material.min.js"></script -->
 <!-- script src="https://code.responsivevoice.org/responsivevoice.js?key=5EOaIzCL"></script -->
 
 
