@@ -13,4 +13,4 @@ Without consent from me no one has authority over me. Acting as if this were so,
 
 I shall always be held to account for a CORPUS DELECTI (body of crime) CRIME: meaning a crime must have been proven before I can be convicted of committing that crime but...I shall always be innocent (not 'not guilty') for any alleged crimes/offences that do not have PROOF of CLAIM or AUTHORITY (or loss)
 
-[Elaboraation of Disclaimer](/kensho123456/web/wiki/elaboration)
+[Elaboration of Disclaimer](/kensho123456/web/wiki/elaboration)
