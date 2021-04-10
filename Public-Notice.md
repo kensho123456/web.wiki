@@ -1,6 +1,6 @@
 ABOUT THIS DISCLAIMER AND WHAT IT MEANS...AND WHAT I MAY REQUIRE OF YOU
 
-    Proof of Authority — Can you demonstrate proof of authority of the kind required in a court of law. 
+Proof of Authority — Can you demonstrate proof of authority of the kind required in a court of law. 
 
 Could you provide foundation evidence that:—
 
