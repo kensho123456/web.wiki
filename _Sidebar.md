@@ -1,6 +1,7 @@
 Menu
 
 [HOME](/kensho123456/web/wiki/)
+[Public Notice](/kensho123456/web/wiki/Public-Notice)
 
 [WEBSITE](https://kensho123456.github.io/web/)
 
