@@ -22,3 +22,6 @@ Corpus humanum non recipit aestimationem. The human body does not [allow] admit 
 probus et legalis homo, sine consilio legal — without/free of legal advice: Lat. A good and lawful man ; a person who stands rectus in curia:
 
     hibita eat, potest flerl, et quilibet potest renunciaro jun pro so introducto. Although alienation be prohibited, yet, by the consent of all in whose favor it is prohibited, It may take place; for it Is in the power of any man to renounce a law made in his own favor. Co. Litt. 98.
+
+[Public Notice](/kensho123456/web/wiki/Public-Notice)
+
