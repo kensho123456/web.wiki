@@ -1,4 +1,5 @@
-<img src="https://raw.githubusercontent.com/kensho123456/web/master/aliman_002.jpg" />
+<img src="https://raw.githubusercontent.com/kensho123456/web/master/aliman_002.jpg" align = "right"/>
+
 ABOUT THIS DISCLAIMER AND WHAT IT MEANS...AND WHAT I MAY REQUIRE OF YOU
 
 Proof of Authority — Can you demonstrate proof of authority of the kind required in a court of law. 
